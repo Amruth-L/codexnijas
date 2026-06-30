@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563EB;
+  --color-background: #FFFFFF;
+  --color-secondary: #F8FAFC;
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-text-main: #1E293B;
+
+  --font-family-poppins: 'Poppins', sans-serif;
+}
+
+body {
+  font-family: var(--font-family-poppins);
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  @apply antialiased;
+}
+
+@layer utilities {
+  .soft-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  }
+}
